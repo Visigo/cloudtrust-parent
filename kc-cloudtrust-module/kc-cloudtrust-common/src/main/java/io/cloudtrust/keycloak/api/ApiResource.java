@@ -20,11 +20,11 @@ import org.keycloak.services.resources.admin.AdminAuth;
 import org.keycloak.services.resources.admin.permissions.AdminPermissionEvaluator;
 import org.keycloak.services.resources.admin.permissions.AdminPermissions;
 
-import javax.ws.rs.ForbiddenException;
-import javax.ws.rs.NotAuthorizedException;
-import javax.ws.rs.NotFoundException;
-import javax.ws.rs.core.Context;
-import javax.ws.rs.core.HttpHeaders;
+import jakarta.ws.rs.ForbiddenException;
+import jakarta.ws.rs.NotAuthorizedException;
+import jakarta.ws.rs.NotFoundException;
+import jakarta.ws.rs.core.Context;
+import jakarta.ws.rs.core.HttpHeaders;
 
 public class ApiResource {
     private static final Logger LOG = Logger.getLogger(ApiResource.class);
@@ -139,7 +139,7 @@ public class ApiResource {
     }
 
     protected UserModel getUser(RealmModel realm, String userId, AdminAuth auth) {
-        UserModel user = session.userStorageManager().getUserById(realm, userId);
+        UserModel user = session.users().getUserById(realm, userId);
         if (user == null) {
             LOG.infof("Can't find user %s", userId);
             throw new NotFoundException("notFound.user");
