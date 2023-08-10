@@ -18,7 +18,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <cloudtrust.version>${project.version}</cloudtrust.version>
 
-        <maven.compiler.release>11</maven.compiler.release>
+        <maven.compiler.release>17</maven.compiler.release>
 
         <jackson-core.version>2.13.2</jackson-core.version>
         <jackson-databind.version>2.13.2.2</jackson-databind.version>
@@ -42,6 +42,12 @@
                 <artifactId>cloudtrust-common</artifactId>
                 <version>${cloudtrust.version}</version>
             </dependency>
+        <dependency>
+            <groupId>javax</groupId>
+            <artifactId>javaee-web-api</artifactId>
+            <version>6.0</version>
+            <scope>provided</scope>
+        </dependency>
         </dependencies>
     </dependencyManagement>
 
