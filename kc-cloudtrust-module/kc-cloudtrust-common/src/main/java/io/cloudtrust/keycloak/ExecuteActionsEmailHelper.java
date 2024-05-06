@@ -45,7 +45,7 @@ public class ExecuteActionsEmailHelper {
         if (actions.contains(VERIFY_EMAIL_ACTION) && checkAlreadyUsedEmail(session, realm, user)) {
             // Can't validate email as another user is already using the specified one
             Map<String, Object> params = new HashMap<>();
-            params.put("user", new ProfileBean(user));
+            params.put("user", new ProfileBean(user, session));
             // Link is used by themes to build static resource (images)
             params.put("link", link);
             session.getProvider(EmailTemplateProvider.class)

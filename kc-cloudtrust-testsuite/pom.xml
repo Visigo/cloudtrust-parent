@@ -9,7 +9,7 @@
     </parent>
 
     <artifactId>kc-cloudtrust-testsuite</artifactId>
-    <version>23.0.2</version>
+    <version>24.0.1</version>
     <description>Parent for testing of keycloak modules</description>
     <packaging>pom</packaging>
 

@@ -7,7 +7,7 @@
     <parent>
         <groupId>io.cloudtrust</groupId>
         <artifactId>kc-cloudtrust-testsuite</artifactId>
-        <version>23.0.2</version>
+        <version>24.0.1</version>
     </parent>
 
     <artifactId>kc-cloudtrust-test-tools</artifactId>
