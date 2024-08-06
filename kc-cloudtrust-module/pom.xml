@@ -5,13 +5,13 @@
     <parent>
         <groupId>org.keycloak</groupId>
         <artifactId>keycloak-parent</artifactId>
-        <version>24.0.3</version>
+        <version>25.0.2</version>
         <relativePath/>
     </parent>
 
     <groupId>io.cloudtrust</groupId>
     <artifactId>kc-cloudtrust-module</artifactId>
-    <version>24.0.3</version>
+    <version>25.0.2</version>
     <description>Parent for keycloak modules</description>
     <packaging>pom</packaging>
 

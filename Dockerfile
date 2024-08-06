@@ -1,5 +1,5 @@
-FROM maven:3-amazoncorretto-17
+FROM maven:3-eclipse-temurin-21
 
 COPY . .
 
-RUN mvn -T4 clean install -DskipTests=true
+RUN mvn -e -T4 clean install -DskipTests=true
