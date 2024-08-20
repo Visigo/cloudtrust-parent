@@ -105,7 +105,8 @@ public class ApiResource {
         }
 
         LOG.debugf("authenticated admin access for: %s", auth.getUser().getUsername());
-        Cors.add(request).allowedOrigins(auth.getToken()).allowedMethods("GET", "PUT", "POST", "DELETE").exposedHeaders("Location").auth().build(response);
+	
+	Cors.builder().allowedOrigins(auth.getToken()).allowedMethods("GET", "PUT", "POST", "DELETE").exposedHeaders("Location").auth().add();
 
         return auth;
     }
