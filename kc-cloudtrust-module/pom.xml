@@ -5,13 +5,13 @@
     <parent>
         <groupId>org.keycloak</groupId>
         <artifactId>keycloak-parent</artifactId>
-        <version>26.0.8</version>
+        <version>26.1.1</version>
         <relativePath/>
     </parent>
 
     <groupId>io.cloudtrust</groupId>
     <artifactId>kc-cloudtrust-module</artifactId>
-    <version>26.0.8</version>
+    <version>26.1.1</version>
     <description>Parent for keycloak modules</description>
     <packaging>pom</packaging>
 
@@ -21,7 +21,7 @@
 
     <properties>
         <cloudtrust.version>3.1.0</cloudtrust.version>
-        <keycloak.version>26.0.8</keycloak.version>
+        <keycloak.version>26.1.1</keycloak.version>
         <flatbuffers.version>1.10.0</flatbuffers.version>
         <apache-collections.version>4.4</apache-collections.version>
 
