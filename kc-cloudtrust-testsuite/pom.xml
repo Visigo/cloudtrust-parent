@@ -9,7 +9,7 @@
     </parent>
 
     <artifactId>kc-cloudtrust-testsuite</artifactId>
-    <version>26.4.4</version>
+    <version>26.8.3</version>
     <description>Parent for testing of keycloak modules</description>
     <packaging>pom</packaging>
 
@@ -27,7 +27,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
         <cloudtrust.version>3.1.0</cloudtrust.version>
-        <keycloak.version>26.4.4</keycloak.version>
+        <keycloak.version>26.8.3</keycloak.version>
         <arquillian-graphene.version>2.5.4</arquillian-graphene.version>
         <undertow.version>1.0.0.Alpha2</undertow.version>
         <resteasy.version>4.7.5.Final</resteasy.version>

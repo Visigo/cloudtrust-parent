@@ -8,6 +8,7 @@ import org.keycloak.events.Details;
 import org.keycloak.events.EventBuilder;
 import org.keycloak.events.EventType;
 import org.keycloak.models.KeycloakSession;
+import org.keycloak.models.KeycloakSessionFactory;
 import org.keycloak.models.RealmModel;
 import org.keycloak.models.UserModel;
 import org.mockito.Mockito;
@@ -33,6 +34,11 @@ class EventsTest {
         Mockito.when(realm.isEventsEnabled()).thenReturn(false);
         Mockito.when(realm.getEventsListenersStream()).thenReturn(Stream.of());
         Mockito.when(clientConnection.getRemoteAddr()).thenReturn(ipAddr);
+
+        // As of Keycloak 26.8, EventBuilder looks up event listeners through the session factory
+        KeycloakSessionFactory sessionFactory = Mockito.mock(KeycloakSessionFactory.class);
+        Mockito.when(kcSession.getKeycloakSessionFactory()).thenReturn(sessionFactory);
+        Mockito.when(sessionFactory.getProviderFactoriesStream(Mockito.any())).thenReturn(Stream.of());
 
         EventBuilder event = new EventBuilder(realm, kcSession, clientConnection);
         Mockito.when(ctx.getEvent()).thenReturn(event);

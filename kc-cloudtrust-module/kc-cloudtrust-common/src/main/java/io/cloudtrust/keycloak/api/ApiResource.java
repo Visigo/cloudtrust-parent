@@ -106,7 +106,7 @@ public class ApiResource {
 
         LOG.debugf("authenticated admin access for: %s", auth.getUser().getUsername());
 	
-	Cors.builder().allowedOrigins(auth.getToken()).allowedMethods("GET", "PUT", "POST", "DELETE").exposedHeaders("Location").auth().add();
+	Cors.builder().checkAllowedOrigins(auth.getToken()).allowedMethods("GET", "PUT", "POST", "DELETE").exposedHeaders("Location").auth().add();
 
         return auth;
     }
@@ -132,7 +132,7 @@ public class ApiResource {
             throw new NotFoundException("notFound.realm");
         }
 
-        if (!auth.getRealm().equals(realmManager.getKeycloakAdminstrationRealm()) && !auth.getRealm().equals(realm)) {
+        if (!auth.getRealm().equals(realmManager.getKeycloakAdministrationRealm()) && !auth.getRealm().equals(realm)) {
             throw new ForbiddenException();
         }
 
